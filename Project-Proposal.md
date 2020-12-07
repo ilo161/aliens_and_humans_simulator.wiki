@@ -22,3 +22,8 @@ Perhaps change day to night. Small features. Add aliens the <body> </body>
   * I plan on encountering challenges with the multitude of setInterval() that will be on the screen. There will be at least a minimum of...24 timers. and one for the aliens.
   * Ram heavy. To solve this I shall use low cell sprites and minimal animations for buildings. The important animation is the aliens.
 
+* Backend
+  * To educational purposes. If time allows, I want to implement firebase to keep a tally of how many times the aliens have turned the humans into sheep versus the times the aliens have gifted the humans.
+
+### Wireframe Below
+![Wireframe of Project](https://github.com/ilo161/aliens_and_humans_simulator/blob/master/src/images/aliens_humans_wireframe.png)
